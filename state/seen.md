@@ -34,3 +34,6 @@ Format: `Company — Title — posted-date — tier`
 - EnergyAustralia — Digital UX/UI Designer, Design System — 2026-10-05 — ⏳
 - Uptick — Senior Product Designer — 2026-10-09 — ⏳
 - Medibank — Senior CX Designer (AI Hub) — 2026-10-16 — ⏳
+- QuantumIT — Senior Product Designer - Visual Design & Design System — 2026-11-09 — ⏳
+- Department of Families, Fairness & Housing — Principal Service Designer — 2026-11-15 — ⏳
+- Salient Group — AI Experience Designer — 2026-11-12 — ⏳

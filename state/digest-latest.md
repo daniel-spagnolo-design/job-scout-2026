@@ -1,13 +1,24 @@
-# Job Scout — 2026-11-09
+# Job Scout — 2026-11-16
 
 ## 🔥 New strong fits
-No new strong fits this run.
+- None this run.
 
-## ⏳ Also new
-0 new maybes.
+## ⏳ Also new — 3 maybes
+- **Senior Product Designer - Visual Design & Design System — QuantumIT** · 60/100 · rate unknown
+  - Why: design systems scope, senior level, Melbourne (Carlton); consultancy flag applies
+  - ⚠️ If perm: score drops to 50/100 (borderline); enrich next run
+  - https://au.seek.com/job/95767228
+
+- **Principal Service Designer — Dept of Families, Fairness & Housing** · principal level · rate unknown
+  - Why: Victorian government, public good domain, Melbourne; Informed Decisions AU gov background is a hook
+  - ⚠️ Principal level per criteria — log in maybe, do not score as fit; verify VPS salary band
+  - https://au.seek.com/job/95875316
+
+- **AI Experience Designer — Salient Group** · 60/100 · rate unknown
+  - Why: AI-native title, Melbourne-based; Culture Amp AI portfolio is a direct hook
+  - ⚠️ Level unconfirmed; potential unicorn ad; company not found in search — enrich next run
+  - https://www.linkedin.com/jobs/view/4487976643
 
 ## 📊 Market note
-- Quiet week: 8 alerts, 0 keepers — SEEK dominated by retail, graphic, and building roles.
-- Up Bank Senior PD (Aug 2026) confirmed closed (Greenhouse 404).
-- REA Group Senior PD is a recurring false alert — listing expired Nov 2025.
-- All 4 target companies (Atlassian, Up Bank, Airwallex, Mable) show no new product design openings.
+- Target companies Dovetail, Eucalyptus, and Deputy all have active design roles but Sydney-only — Melbourne applicants not eligible without confirmed remote.
+- QuantumIT (Carlton) first appearance in this scan; IT consultancy hiring for two design profiles simultaneously.

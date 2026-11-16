@@ -15,6 +15,25 @@ Running master file. The weekly scan appends here; existing entries are never re
 - ⚠️ Issues: one per bullet
 Omit empty sub-sections. -->
 
+### 2026-11-16 · run 17
+- 📥 Alerts read: 10
+- ✅ New: 🔥 0 · ⏳ 3
+- **Added**
+  - ⏳ **QuantumIT** — Senior Product Designer - Visual Design & Design System · 60/100 · Carlton, Melbourne · design systems focus, consultancy
+  - ⏳ **Dept of Families, Fairness & Housing** — Principal Service Designer · principal level per criteria · Melbourne · government
+  - ⏳ **Salient Group** — AI Experience Designer · 60/100 · Melbourne · AI-native, level and company type unconfirmed
+- **Hard-filtered**
+  - **AMP Services** — UX/UI Designer · no "senior" in title; likely below senior
+  - **Iress Limited** — Product Designer · no "senior" in title; likely below senior
+  - **QuantumIT** — Product Designer - Interaction Design & UX Research · no "senior" in title
+  - **Dovetail** — no Melbourne-eligible opening; Sydney only, relocation offered (not remote)
+  - **Eucalyptus** — no Melbourne-eligible opening; NSW-remote only, not Melbourne
+  - **Deputy** — no Melbourne-eligible opening; Sydney hybrid only
+- **Discarded**
+  - **carsales** — Senior Product Designer · same as run 14 assessment; large enterprise, automotive domain, not Daniel's fit
+  - **Non-digital roles** — graphic design (Hokkaido, PILLAR), packaging, production coordinator, industrial design; discipline mismatch
+- 🎯 Targets checked: Dovetail (no Melbourne-eligible role found), Eucalyptus (NSW-remote only), Deputy (Sydney hybrid), Atticus (already in seen.md — skip)
+
 ### 2026-11-09 · run 16
 - 📥 Alerts read: 8
 - ✅ New: 🔥 0 · ⏳ 0
@@ -882,6 +901,75 @@ Last digest sent after run: —
 
 ---
 
+### ⏳ Senior Product Designer - Visual Design & Design System — QuantumIT
+**60/100** _(contract type unknown; if perm −10 → 50/100 borderline; scored from alert only — enrich next run)_ · Contract/Perm TBC · Carlton, Melbourne · Posted ~2026-11-09
+
+**Why it fits**
+- Design systems scope aligns with Informed Decisions first-DS ownership (AU gov/retail data platform).
+- Senior level, Melbourne inner-city office — no commute concern.
+- Craft/quality signal: design system role signals an org investing in design rigour.
+
+**Watch-outs**
+- QuantumIT is an IT consultancy — client-work context likely; product domain unknown.
+- If perm, score drops to 50/100 (borderline after −10 handicap).
+- No discovery, 0→1, or AI-native signals visible in alert snippet.
+- Full JD not retrieved — enrich next run before acting.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify
+- 👤 Contacts: no named contact found
+- 🎯 Angle: Informed Decisions design system (first DS at a gov/retail data platform) is the direct proof point; Culture Amp B2B craft adds weight
+- 🔗 Link: https://au.seek.com/job/95767228
+
+---
+
+### ⏳ Principal Service Designer — Department of Families, Fairness & Housing
+**Principal level — log in maybe, do not score** · Perm (assumed) · Melbourne VIC · Posted ~2026-11-15
+
+**Why it fits**
+- Victorian government department — public good and government domain, both high-fit areas for Daniel.
+- Melbourne-based.
+- Informed Decisions AU government experience is a direct background hook.
+
+**Watch-outs**
+- Principal level per criteria: log as ⏳ with note; do not score as fit.
+- "Service Designer" title — verify role is digital product design, not service mapping or ops redesign.
+- VPS salary bands may sit below $140K threshold — confirm before applying.
+- Full JD not retrieved — enrich next run.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown (government VPS band — verify exceeds $140K)
+- 📅 Start: not stated — verify
+- 👤 Contacts: no named contact found
+- 🎯 Angle: AU government domain experience (Informed Decisions — AU gov and retail data platform redesign) maps to this department's service design scope
+- 🔗 Link: https://au.seek.com/job/95875316
+
+---
+
+### ⏳ AI Experience Designer — Salient Group
+**60/100** _(scored from LinkedIn snippet; level and company type unconfirmed — enrich next run)_ · Contract/Perm TBC · Melbourne · Found 2026-11-12
+
+**Why it fits**
+- AI-native role title — aligns with Daniel's Culture Amp AI portfolio (AI Coach, Comment Summaries, platform-wide AI design patterns).
+- Melbourne-based — no relocation or commute concern.
+- LinkedIn algorithm flagged as similar to Senior Product Designer level.
+
+**Watch-outs**
+- "AI Experience Designer / Product Design & UX/UI" combined subtitle — potential unicorn ad; verify on application.
+- Salient Group: company not found in search — size, domain, and type unconfirmed.
+- "Senior" not explicit in title — verify seniority level before applying.
+- Full JD not retrieved — score is provisional; could drop below ⏳ if unicorn or below-senior confirmed.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify
+- 👤 Contacts: no named contact found
+- 🎯 Angle: Culture Amp AI Coach is a direct proof point for AI-native product design at enterprise scale — lead with this if the company is an AI consultancy or product company
+- 🔗 Link: https://www.linkedin.com/jobs/view/4487976643
+
+---
+
 ## 💀 Expired but relevant — outreach targets
 <!-- ### 💀 [Role] — [Company] — closed YYYY-MM-DD
 **Why it was a fit** — bullets
@@ -957,6 +1045,13 @@ Last digest sent after run: —
 
 ## 📊 Market notes
 <!-- Newest first. A dated **YYYY-MM-DD (run N)** line, then one bullet per observation. -->
+
+**2026-11-16 (run 17)**
+- 10 inbox emails yielded 3 new ⏳ keepers despite high noise from SEEK graphic/industrial design alerts.
+- QuantumIT (Carlton) advertising two simultaneous product designer roles — design systems and interaction design — first time this consultancy has appeared in this scan.
+- Target companies Dovetail, Eucalyptus, and Deputy all have active design roles but Sydney-based only; Melbourne applicants not eligible without confirmed remote option.
+- Government sector: Dept of Families, Fairness & Housing advertising Principal Service Designer — public sector design hiring continues.
+- Salient Group (AI Experience Designer, Melbourne) is a new company in alerts — unable to verify company profile via web search; enrich next run.
 
 **2026-11-09 (run 16)**
 - 8 inbox emails from SEEK/LinkedIn/Indeed generated 0 new keepers — high noise-to-signal week.
