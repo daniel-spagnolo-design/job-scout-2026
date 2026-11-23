@@ -15,6 +15,17 @@ Running master file. The weekly scan appends here; existing entries are never re
 - ⚠️ Issues: one per bullet
 Omit empty sub-sections. -->
 
+### 2026-11-23 · run 18
+- 📥 Alerts read: 12
+- ✅ New: 🔥 0 · ⏳ 1
+- **Added**
+  - ⏳ **LOKE Digital** — Senior Head of Product Design · management note · $140k–$175k + super · Collingwood Melbourne · hospitality tech
+- **Discarded**
+  - **Syfe** — Senior Product Designer (6m contract, Melbourne) · insufficient JD detail; provisional score <50; monitor careers.syfe.com next run
+  - **Non-digital roles** — graphic design (Armstrong Flooring, Haus Group, Unmarked Group), apparel/textiles, retail, production coordinator; discipline mismatch
+  - **Moose Toys** — Junior Product Designer · below senior (hard filter)
+- 🎯 Targets checked: Bupa (no new roles — consistent with run 13), Lorikeet (no current openings — consistent with runs 4, 8, 13), EatClub (no design role — consistent with runs 4, 8, 13), New Forests (no design roles — consistent with runs 4, 8, 13)
+
 ### 2026-11-16 · run 17
 - 📥 Alerts read: 10
 - ✅ New: 🔥 0 · ⏳ 3
@@ -970,6 +981,30 @@ Last digest sent after run: —
 
 ---
 
+### ⏳ Senior Head of Product Design — LOKE Digital
+**Management/leadership role — log in maybe, do not score** · Perm · Collingwood, Melbourne · Posted ~2026-11-22
+
+**Why it fits**
+- Melbourne-based hospitality tech (branded ordering, loyalty, marketing apps for venues).
+- Collingwood HQ — no commute concern.
+- Salary band disclosed upfront.
+
+**Watch-outs**
+- "Head of" = people management scope; Daniel's preference is IC craft, not management.
+- Per criteria: log in maybe with note; do not score as a fit.
+- Hospitality tech domain — not a preferred area (same domain concern as EatClub, discarded run 8).
+- Perm only; $140k low end is at the hard-filter threshold for a Head-of role.
+- Design team scale and structure at LOKE unknown.
+
+**Practicals**
+- 💰 Rate/salary: $140k–$175k + super (perm, stated). Low end at the $140k threshold.
+- 📅 Start: not stated — verify.
+- 👤 Contacts: no named contact found
+- 🎯 Angle: if scope turns out to be IC-lead rather than management, lead with Informed Decisions design system + Culture Amp AI portfolio; mention Melbourne product team context
+- 🔗 Link: https://au.seek.com/job/96040505
+
+---
+
 ## 💀 Expired but relevant — outreach targets
 <!-- ### 💀 [Role] — [Company] — closed YYYY-MM-DD
 **Why it was a fit** — bullets
@@ -1045,6 +1080,12 @@ Last digest sent after run: —
 
 ## 📊 Market notes
 <!-- Newest first. A dated **YYYY-MM-DD (run N)** line, then one bullet per observation. -->
+
+**2026-11-23 (run 18)**
+- LOKE Digital (hospitality tech, Collingwood) advertising Senior Head of Product Design — first LOKE listing in this scan; management scope, logged in maybe.
+- All 4 target companies (Bupa, Lorikeet, EatClub, New Forests) confirmed no new design roles — consistent with prior run assessments.
+- Syfe (fintech/wealth, Melbourne) surfaced in LinkedIn alerts for Senior Product Designer (6m contract) — insufficient JD detail to score; monitor careers.syfe.com next run.
+- SEEK alert noise again dominated by graphic design, apparel, textile, and retail roles — low signal-to-noise for product design.
 
 **2026-11-16 (run 17)**
 - 10 inbox emails yielded 3 new ⏳ keepers despite high noise from SEEK graphic/industrial design alerts.

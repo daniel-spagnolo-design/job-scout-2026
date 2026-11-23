@@ -37,3 +37,4 @@ Format: `Company — Title — posted-date — tier`
 - QuantumIT — Senior Product Designer - Visual Design & Design System — 2026-11-09 — ⏳
 - Department of Families, Fairness & Housing — Principal Service Designer — 2026-11-15 — ⏳
 - Salient Group — AI Experience Designer — 2026-11-12 — ⏳
+- LOKE Digital — Senior Head of Product Design — 2026-11-22 — ⏳
