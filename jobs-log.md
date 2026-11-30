@@ -15,6 +15,20 @@ Running master file. The weekly scan appends here; existing entries are never re
 - ⚠️ Issues: one per bullet
 Omit empty sub-sections. -->
 
+### 2026-11-30 · run 19
+- 📥 Alerts read: 12
+- ✅ New: 🔥 0 · ⏳ 1
+- **Added**
+  - ⏳ **Kmart** — Principal Product Designer · principal-level per rubric · Chadstone Melbourne · enterprise retail
+- **Discarded**
+  - **Sigma Healthcare** — Digital Design Lead · pharma wholesale org; role type ambiguous (possibly brand/marketing); score <50
+  - **Syfe** — Senior Product Designer (6m contract) · run 18 flagged to monitor; JD still unretrievable; score remains <50; removing from active tracking
+  - **Latitude IT** — Senior Product Designer · staffing agency; end client unknown
+  - **Aquent Australia** — Senior Product Designer · staffing agency; end client unknown
+  - **FinXL IT Professional Services** — Digital Designer · below senior, agency; discipline unclear
+  - **Non-digital roles** — graphic design (SEEK alerts), apparel, retail, production; discipline mismatch
+- 🎯 Targets checked: Blinq (no new roles — Staff and Senior already logged), Sapia.ai (no product designer roles — consistent with run 9), Harrison.ai (no product designer roles — consistent with prior runs), SafetyCulture (Lever listing 404/expired; was Sydney-based)
+
 ### 2026-11-23 · run 18
 - 📥 Alerts read: 12
 - ✅ New: 🔥 0 · ⏳ 1
@@ -1005,6 +1019,30 @@ Last digest sent after run: —
 
 ---
 
+### ⏳ Principal Product Designer — Kmart
+**Principal level — log in maybe, do not score** · Perm (assumed) · Chadstone, Melbourne · Found 2026-11-23
+
+**Why it fits**
+- Principal IC level — above-senior scope; meets level requirement.
+- Melbourne-based (Chadstone) — no location concern.
+- Kmart Group (Wesfarmers) is investing in design at principal IC level.
+
+**Watch-outs**
+- Principal level per criteria: log in maybe, do not score as a fit.
+- Enterprise retail (~40,000 employees) — no startup/scale-up bonus.
+- Retail domain — not in Daniel's preferred public-good areas.
+- Full JD not retrieved (SEEK 403) — scope and design team structure unknown.
+- No discovery, AI-native, or craft signals visible without the JD.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify
+- 👤 Contacts: no named contact found
+- 🎯 Angle: Informed Decisions design system + Culture Amp B2B platform experience; if Kmart is building a Principal-level IC craft culture, the systems thinking angle is relevant
+- 🔗 Link: https://au.seek.com/job/96149012
+
+---
+
 ## 💀 Expired but relevant — outreach targets
 <!-- ### 💀 [Role] — [Company] — closed YYYY-MM-DD
 **Why it was a fit** — bullets
@@ -1080,6 +1118,13 @@ Last digest sent after run: —
 
 ## 📊 Market notes
 <!-- Newest first. A dated **YYYY-MM-DD (run N)** line, then one bullet per observation. -->
+
+**2026-11-30 (run 19)**
+- Kmart Group (Wesfarmers) advertising Principal Product Designer for first time in this scan — enterprise retail, not a preferred domain; logged per Principal rubric.
+- SafetyCulture had a Senior PD on Lever but listing returned 404 (expired/filled); appeared Sydney-only.
+- Sapia.ai and Harrison.ai continue to show no open design roles — no change from runs 9+ onward.
+- Syfe Senior PD (6m contract, Melbourne) flagged for monitoring in run 18; JD still unretrievable; removing from active tracking.
+- SEEK alert noise remains high: graphic/apparel/retail roles continue to dominate product designer search results.
 
 **2026-11-23 (run 18)**
 - LOKE Digital (hospitality tech, Collingwood) advertising Senior Head of Product Design — first LOKE listing in this scan; management scope, logged in maybe.
