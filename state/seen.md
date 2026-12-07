@@ -39,3 +39,6 @@ Format: `Company — Title — posted-date — tier`
 - Salient Group — AI Experience Designer — 2026-11-12 — ⏳
 - LOKE Digital — Senior Head of Product Design — 2026-11-22 — ⏳
 - Kmart — Principal Product Designer — 2026-11-23 — ⏳
+- Canva — Product Designer (Senior/Craft Lead) - Editing AI — 2026-12-07 — ⏳
+- Canva — Lead Product Designer - Learning Workflows — 2026-12-07 — ⏳
+- ACER — Senior User Experience Designer — 2026-12-03 — ⏳

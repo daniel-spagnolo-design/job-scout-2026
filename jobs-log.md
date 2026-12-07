@@ -15,6 +15,24 @@ Running master file. The weekly scan appends here; existing entries are never re
 - ⚠️ Issues: one per bullet
 Omit empty sub-sections. -->
 
+### 2026-12-07 · run 20
+- 📥 Alerts read: 12
+- ✅ New: 🔥 0 · ⏳ 3
+- **Added**
+  - ⏳ **Canva** — Product Designer (Senior/Craft Lead) - Editing AI · 50/100 · contractor · AI-native editing features · Australia remote
+  - ⏳ **Canva** — Lead Product Designer - Learning Workflows · 50/100 · perm · education group · Australia
+  - ⏳ **ACER** — Senior User Experience Designer · 50/100 · perm · Camberwell Melbourne · education/assessment nonprofit
+- **Hard-filtered**
+  - **Access4** — Product Designer · no "Senior" in title; below senior hard filter
+- **Discarded**
+  - **MYOB** — Senior Product Designer · large enterprise, B2B accounting SaaS, no AI/discovery signals visible; score ~35
+  - **Syfe** — Senior Product Designer (6m contract) · same discard as run 19; JD still unretrievable
+  - **Envato** — Product Designer, Visual Craft & AI · previously hard-filtered run 12 (open to non-designers); apply-by Nov 2026 passed
+  - **Linktree** — UX/UI Designer (Web, 6m contract) · level unclear; consumer app; below threshold
+  - **Amber** — Senior Growth Designer · previously assessed Jan 2026 (run 15); growth/activation focus; same discard
+  - **Non-digital roles** — SEEK graphic, apparel, junior, fabric, production roles; discipline/level mismatch
+- 🎯 Targets checked: Amber (no new PD roles — Staff/Principal already logged), Heidi Health (no new roles — all previously assessed), Cadmus (same May 2026 Senior PD — already logged), Canva (2 new ⏳ roles found)
+
 ### 2026-11-30 · run 19
 - 📥 Alerts read: 12
 - ✅ New: 🔥 0 · ⏳ 1
@@ -1043,6 +1061,82 @@ Last digest sent after run: —
 
 ---
 
+### ⏳ Product Designer (Senior/Craft Lead) - Editing AI — Canva
+**50/100** _(contractor; scored from search snippets — enrich next run)_ · Contract · Australia remote · Found 2026-12-07
+
+**Why it fits**
+- AI-native role explicitly focused on Editing AI features.
+- "Craft Lead" framing signals quality-bar ownership and design influence, not just delivery.
+- Portfolio piece built with AI is part of the application — aligns with Daniel's AI design practice from Culture Amp.
+- AU-based contractor role; no relocation or timezone concern.
+- Canva's high craft standard is well-established.
+
+**Watch-outs**
+- Canva is a large company (3,000+ employees) — no startup/scaleup bonus applied.
+- Domain is creative tools/B2C — not health, gov, or education; no domain bonus.
+- Full JD not retrieved — score is provisional from search snippets; could shift.
+- Some boards listed apply-by as Nov 2026 — verify role is still open on canva.com/careers.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify
+- 👤 Contacts: no named hiring manager found
+- 🎯 Angle: Culture Amp AI Coach and AI design patterns portfolio directly matches the "Editing AI" brief — lead with shipped AI product work
+- 🔗 Link: https://builtin.com/job/product-designer-senior-craft-lead-editing-ai/2533655 _(verify on canva.com/careers)_
+
+---
+
+### ⏳ Lead Product Designer - Learning Workflows — Canva
+**50/100** _(perm −10 applied; pre-perm score 60; borderline — enrich next run)_ · Perm · Australia · Found 2026-12-07
+
+**Why it fits**
+- Canva Education group — "getting Canva into every classroom and Campus."
+- Education/public-good domain; aligns with Cadmus and Edrolo precedent in this log.
+- Lead IC level — scope implies end-to-end ownership of the learning workflows product area.
+- Canva design team is known for high craft standards and design maturity.
+- AU-based.
+
+**Watch-outs**
+- Perm −10 handicap applied; pre-perm score ~60.
+- Canva is large (not startup/scaleup) — no size bonus.
+- "Learning Workflows" could be execution-focused delivery rather than discovery-first; full JD needed to confirm.
+- Full JD not retrieved — scored from search snippet only; enrich next run.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify
+- 👤 Contacts: no named hiring manager found
+- 🎯 Angle: edtech domain experience (Cadmus resonance), design system ownership, senior IC craft track record — frame around Canva Education's mission
+- 🔗 Link: https://builtin.com/job/lead-product-designer-learning-workflows/2549619 _(verify on canva.com/careers)_
+
+---
+
+### ⏳ Senior User Experience Designer — Australian Council for Educational Research (ACER)
+**50/100** _(perm −10 applied; borderline; scored from LinkedIn snippet — enrich next run)_ · Perm · Camberwell, Melbourne · Posted ~2026-12-03
+
+**Why it fits**
+- ACER is Australia's leading independent education research organisation (NAPLAN, PISA, international assessments).
+- Education + public good domain: strong alignment with Daniel's preferred sectors.
+- Senior UXD at a research org likely involves research-informed design — connects to Daniel's calibration approach.
+- Camberwell, Melbourne — no location concern.
+- Assessment platforms are complex, high-stakes product design; craft matters.
+
+**Watch-outs**
+- Perm −10 handicap applied; score is provisional without full JD.
+- "User Experience Designer" title — verify role is digital product design, not pure UX research or service mapping.
+- Large nonprofit (~500+ staff) — no startup/scaleup bonus; could have enterprise-pace design process.
+- No explicit AI, discovery, or 0→1 signals visible from LinkedIn snippet.
+- Could drop below ⏳ if JD is execution-only or salary is below $140k.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify
+- 👤 Contacts: no named hiring manager found
+- 🎯 Angle: education/public-good domain experience adjacent to Cadmus work; Informed Decisions research-org and government context
+- 🔗 Link: https://www.linkedin.com/jobs/view/4492118508/
+
+---
+
 ## 💀 Expired but relevant — outreach targets
 <!-- ### 💀 [Role] — [Company] — closed YYYY-MM-DD
 **Why it was a fit** — bullets
@@ -1118,6 +1212,11 @@ Last digest sent after run: —
 
 ## 📊 Market notes
 <!-- Newest first. A dated **YYYY-MM-DD (run N)** line, then one bullet per observation. -->
+
+**2026-12-07 (run 20)**
+- Canva advertising multiple distinct product design roles concurrently (Editing AI, Learning Workflows, Content Platform, Design Leader) — most active design hiring seen at Canva in this scan.
+- ACER (Australian Council for Educational Research) entered the product design job market — first time a major national education assessment body has appeared in SEEK/LinkedIn alerts for a Senior UX role.
+- Syfe Senior PD (6m contract) dropped from active tracking after two deferred runs with no retrievable JD — recurs in LinkedIn alerts but cannot be evaluated from snippets alone.
 
 **2026-11-30 (run 19)**
 - Kmart Group (Wesfarmers) advertising Principal Product Designer for first time in this scan — enterprise retail, not a preferred domain; logged per Principal rubric.
