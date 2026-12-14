@@ -15,6 +15,33 @@ Running master file. The weekly scan appends here; existing entries are never re
 - ⚠️ Issues: one per bullet
 Omit empty sub-sections. -->
 
+### 2026-12-14 · run 21
+- 📥 Alerts read: 13
+- ✅ New: 🔥 1 · ⏳ 4
+- **Added**
+  - 🔥 **Up Bank (Ferocia)** — Senior Product Designer · 82/100 · Melbourne · scale-up consumer fintech · e2e ownership, craft-renowned
+  - ⏳ **Atlassian** — Senior Product Designer, AI · 65/100 · AU remote · perm · AI-native, enterprise + perm pull below 🔥
+  - ⏳ **Linktree** — Staff Product Designer · 65/100 · Melbourne (verify — prior runs US-only) · staff level, scale-up
+  - ⏳ **SEEK Limited** — Senior Head of Design · Head-of level, not scored as IC fit · Cremorne Melbourne
+  - ⏳ **pay.com.au** — Senior Product Designer · 55/100 · Melbourne · AU fintech payments · limited JD detail
+- **Hard-filtered**
+  - **Easygo Group Holdings** — Multimedia Designer · gambling industry (hard filter)
+  - **Specsavers** — Store Designer · retail store design, not digital product
+  - **Country Road** — Textile Print Designer · textile/fashion, not digital
+  - **Headstart International** — Junior Product Developer · below senior
+  - **Haus Group Australia** — Junior Creative Marketing Coordinator · junior, not product design
+  - **BYD Australia** — Senior Product Planning Specialist · automotive, not digital product design
+  - **Huxbaby** — Junior Designer · below senior
+  - **Seed & Sprout** — Junior Product Developer · below senior
+  - **Kmart** — Senior Product Manager · PM role, not design
+  - **Medibank** — Product Lead · PM role, not design
+  - **Cricket Australia** — Senior Product Manager · PM role, not design
+  - **The Hairy Pill** — Product Specialist · not a design role; $90–100k well below threshold
+- **Discarded**
+  - **Talent (agency)** — UX Designer · staffing agency, vague ad, level/client unconfirmed; score <50
+- 🎯 Targets checked: Atlassian (new AI role posted ~Dec 3 — logged ⏳), Up Bank/Ferocia (new Senior PD role — logged 🔥, first IC role since scan began), Airwallex (search shows possible repost of existing Staff PD entry — no new distinct role confirmed; existing entry stands), Mable (no new roles beyond logged entries)
+- ⚠️ Issues: Greenhouse (Up Bank) and Built In (Atlassian) URLs 404/403 — both roles scored from search snippets only; enrich next run
+
 ### 2026-12-07 · run 20
 - 📥 Alerts read: 12
 - ✅ New: 🔥 0 · ⏳ 3
@@ -438,6 +465,30 @@ Last digest sent after run: —
   - A Director of Product (APAC) role is also open — this person will likely sit above this designer. https://au.linkedin.com/jobs/view/director-of-product-apac-at-cadmus-3409137333
 - 🎯 Angle: "Ex-designer on complex institutional B2B workflows (Culture Amp HR AI, Informed Decisions gov data) with design system ownership — both map to Cadmus's craft-led, workflow-transformation brief."
 - 🔗 Link: https://apply.workable.com/cadmus-io/j/7537B56A80
+
+---
+
+### 🔥 Senior Product Designer — Up Bank (Ferocia)
+**82/100** _(perm −10 applied conservatively; scored from search snippets — enrich next run)_ · Contract/Perm unknown · Melbourne · Found 2026-12-14
+
+**Why it fits**
+- Ferocia (Up's parent) explicitly hiring to "lead the work on savings and home loan experiences" — end-to-end ownership.
+- Up Bank is renowned in AU for exceptional craft-led product design.
+- Scale-up size (~150 employees) means genuine senior-IC visibility and impact.
+- Financial-inclusion ethos — people-centred domain.
+- Melbourne HQ; strong design culture aligns with Daniel's craft values.
+
+**Watch-outs**
+- Contract type unconfirmed — perm handicap applied conservatively.
+- Full JD not retrieved (Greenhouse 404) — score is provisional.
+- Consumer fintech domain — not health/gov/education; partial domain match only.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify start date
+- 👤 Contacts: no named design leadership confirmed from search.
+- 🎯 Angle: ex-Culture Amp AI designer with scale-up fintech-adjacent track record (Onfido identity verification, Babylon digital health); craft and design system ownership directly relevant to Up's high craft bar.
+- 🔗 Link: https://up.com.au/careers/ | https://ferocia.com.au/jobs
 
 ---
 
@@ -1137,6 +1188,96 @@ Last digest sent after run: —
 
 ---
 
+### ⏳ Senior Product Designer, AI — Atlassian
+**65/100** _(perm −10 applied; enterprise −5 applied; scored from search snippets — enrich next run)_ · Perm · AU remote (AEST timezone) · Posted ~2026-12-03
+
+**Why it fits**
+- AI-native role on Atlassian's AI team — accelerating AI innovation across all products and platforms.
+- AU-timezone remote eligible; AEST-based.
+- 5+ years experience required — senior-IC level scope.
+- Design-mature org with high craft standards.
+
+**Watch-outs**
+- Enterprise company (10 k+ employees) — large-org dynamics.
+- Perm only — handicap applied.
+- Full JD not retrieved (403) — discovery and e2e ownership not explicitly confirmed; score could rise with full JD.
+- Large design organisation — IC impact less visible than at a scale-up.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify start date
+- 👤 Contacts: no named hiring manager confirmed.
+- 🎯 Angle: ex-Culture Amp AI designer (shipped AI Coach, Comment Summaries, platform-wide AI design patterns) — directly relevant to Atlassian Intelligence AI team.
+- 🔗 Link: https://www.atlassian.com/company/careers (search "Senior Product Designer AI")
+
+---
+
+### ⏳ Staff Product Designer — Linktree
+**65/100** _(perm −10 applied; scored from LinkedIn alert snippet — location needs verification)_ · Perm likely · Melbourne · Found 2026-12-08
+
+**Why it fits**
+- Staff-level scope matches Daniel's IC seniority target.
+- Linktree is a Melbourne-born scale-up (~200–400 employees, raised $165M+).
+- Multiple team variants including AI Systems, Growth, Commerce, Workspaces — AI Systems variant would fire AI-native signal (+15).
+
+**Watch-outs**
+- Prior runs (10, 15) found this role US-only (SF/LA/NY) — verify LinkedIn job #4460672259 is Melbourne-eligible before applying.
+- Consumer/creator tools domain — not health/gov/education.
+- Perm assumed — handicap applied.
+- Specific team variant not confirmed from alert snippet.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify start date
+- 👤 Contacts: no named design leadership confirmed.
+- 🎯 Angle: staff-level IC with scale-up growth-stage experience (Culture Amp, Informed Decisions); if AI Systems team, Culture Amp AI portfolio is directly relevant.
+- 🔗 Link: https://linktr.ee/jobs | LinkedIn job #4460672259
+
+---
+
+### ⏳ Senior Head of Design — SEEK Limited
+_Head-of level — logged per rubric, not scored as IC fit_ · Perm · Cremorne, Melbourne VIC · Posted 2026-12-06 (SEEK job #96411470)
+
+**Why it fits**
+- SEEK is a Melbourne-based B2B/consumer platform with large design org.
+- Head of Design signals design-leadership scale; worth noting if Daniel's interest in IC vs management evolves.
+- Domain overlap: SEEK works in HR tech and employment platforms — adjacent to Culture Amp HR background.
+
+**Watch-outs**
+- People management role, not IC design — criteria says log in maybe, do not score as IC fit.
+- Enterprise company — large-org dynamics.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated
+- 👤 Contacts: no named contact found.
+- 🎯 Angle: n/a (management role — not currently Daniel's target)
+- 🔗 Link: https://au.seek.com/job/96411470
+
+---
+
+### ⏳ Senior Product Designer — pay.com.au
+**55/100** _(scored from LinkedIn alert snippet only — enrich next run)_ · Perm likely · Melbourne · Found 2026-12-08
+
+**Why it fits**
+- Australian fintech payments startup — B2B/consumer SaaS domain.
+- Melbourne-based, senior level.
+- Payments/fintech adjacent to Daniel's Onfido background (identity verification for financial services).
+
+**Watch-outs**
+- Very limited ad detail — score is provisional; vague ad penalty applied.
+- Early-stage startup (pay.com.au) — verify design team maturity and role scope before prioritising.
+- Perm assumed — handicap applied.
+
+**Practicals**
+- 💰 Rate/salary: ⚠️ rate unknown
+- 📅 Start: not stated — verify start date
+- 👤 Contacts: no named contact found.
+- 🎯 Angle: ex-Onfido designer (financial services identity verification, 0→1 craft) with AU fintech angle.
+- 🔗 Link: https://www.linkedin.com/jobs/view/4483810584/
+
+---
+
 ## 💀 Expired but relevant — outreach targets
 <!-- ### 💀 [Role] — [Company] — closed YYYY-MM-DD
 **Why it was a fit** — bullets
@@ -1212,6 +1353,12 @@ Last digest sent after run: —
 
 ## 📊 Market notes
 <!-- Newest first. A dated **YYYY-MM-DD (run N)** line, then one bullet per observation. -->
+
+**2026-12-14 (run 21)**
+- Up Bank/Ferocia advertising Senior Product Designer for the first time since the scan began — first IC design role at this Melbourne consumer fintech (Oct run 11 role was a Product Design Manager, management only).
+- Atlassian AI team posting Senior Product Designer (AU-remote) — first Atlassian AI-specific design role in this scan; prior Atlassian entry was Design Systems (Sep 2026).
+- SEEK alerts this week dominated by non-product-design roles: PM roles, junior fashion/apparel, automotive — lowest digital product design signal-to-noise ratio seen in recent runs.
+- Linktree now appears to have a Melbourne-eligible Staff PD role (job #4460672259) — contrasts with US-only findings in runs 10 and 15; location verification required before applying.
 
 **2026-12-07 (run 20)**
 - Canva advertising multiple distinct product design roles concurrently (Editing AI, Learning Workflows, Content Platform, Design Leader) — most active design hiring seen at Canva in this scan.

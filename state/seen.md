@@ -42,3 +42,8 @@ Format: `Company — Title — posted-date — tier`
 - Canva — Product Designer (Senior/Craft Lead) - Editing AI — 2026-12-07 — ⏳
 - Canva — Lead Product Designer - Learning Workflows — 2026-12-07 — ⏳
 - ACER — Senior User Experience Designer — 2026-12-03 — ⏳
+- Up Bank (Ferocia) — Senior Product Designer — 2026-12-14 — 🔥
+- Atlassian — Senior Product Designer, AI — 2026-12-03 — ⏳
+- Linktree — Staff Product Designer — 2026-12-08 — ⏳
+- SEEK Limited — Senior Head of Design — 2026-12-06 — ⏳
+- pay.com.au — Senior Product Designer — 2026-12-08 — ⏳
